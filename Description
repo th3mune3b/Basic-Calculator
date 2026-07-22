@@ -1,0 +1,23 @@
+# 🧮 Glassmorphic Dark Calculator
+
+A modern, sleek, and responsive web calculator featuring a glowing glassmorphism dark theme. Built with pure HTML, Tailwind CSS, and Vanilla JavaScript.
+
+---
+
+## ✨ Features
+
+- 🎨 **Modern Dark UI**: Designed with glassmorphism, smooth gradients, and glowing accents.
+- ⚡ **Lightweight & Fast**: Zero framework dependencies—runs pure JavaScript directly in the browser.
+- 📱 **Fully Responsive**: Optimized for desktop, tablet, and mobile screens.
+- ⌨️ **Essential Functions**: Supports basic arithmetic operations, percentage calculations, backspace deletion, and complete screen clear.
+
+---
+
+## 🛠️ Tech Stack
+
+- **HTML5** – UI Structure
+- **Tailwind CSS (CDN)** – Modern utility-first styling
+- **JavaScript (ES6)** – DOM manipulation and calculation logic
+
+---
+
